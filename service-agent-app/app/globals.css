@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #1a1a18;
+  --paper: #f7f7f4;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+/* Dashed perforation used on the job-ticket signature element */
+.perforation {
+  background-image: linear-gradient(
+    to right,
+    transparent 0,
+    transparent 6px,
+    #cfcfc8 6px,
+    #cfcfc8 12px
+  );
+  background-size: 12px 2px;
+  background-repeat: repeat-x;
+  background-position: center;
+}
